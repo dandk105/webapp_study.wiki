@@ -1,5 +1,3 @@
-Welcome to the webapp_study wiki!
-
 # このレポジトリは何
 このレポジトリはQAとして基本的なwebappの勉強をするためのレポジトリです
 
@@ -8,9 +6,15 @@ Welcome to the webapp_study wiki!
 主にgitの使い方や、githubの使い方をメインに補足しています
 
 ### Githubについて
-githubとは
+githubとはソースコードを共有し、複数人のメンバーが共同の作業を行うためのプラットフォームです
 
 - Code
+実際のコードを確認することができます。
+この画面にある情報で、主にQAが確認する情報は以下になります
+作業ブランチ
+タグ付けされたバージョン
+最新のコミット
+
 - Issues
 - Pull requests
 - Actions
@@ -18,7 +22,5 @@ githubとは
 アサイン
 ソース
 コミット
-
-
 
 ### Gitについて
