@@ -24,12 +24,12 @@ githubとはソースコードを共有し、複数人のメンバーが共同�
 
 ### Issues
 ### Pull requests
-### Actions
-
 アサイン
 
 ソース
 
 コミット
 
-### Gitについて
+### Actions
+
+## Gitについて
